@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">MJ Bible Study</string>
+    <string name="app_subtitle">Read • Study • Grow</string>
+    <string name="split_label">Split</string>
+    <string name="more_label">மேலும்</string>
+    <string name="tamil_ov_label">தமிழ் OV</string>
+    <string name="prev_short">முந்தைய</string>
+    <string name="next_short">அடுத்து</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_books">புத்தகங்கள்</string>
+    <string name="nav_reader">வாசிக்க</string>
+    <string name="nav_search">தேடல்</string>
+    <string name="nav_saved">சேமித்தவை</string>
+
+    <!-- Home -->
+    <string name="daily_verse_badge">இன்றைய இறைவசனம் • Verse of the Day</string>
+    <string name="continue_reading">தொடர்ந்து படிக்க</string>
+    <string name="read_chapter">அதிகாரம் வாசிக்க</string>
+    <string name="share_verse">பகிர்</string>
+    <string name="quick_passages">பிரபலமான பகுதிகள்</string>
+    <string name="testament_overview">வேதாகம அமைப்பு</string>
+    <string name="old_testament_title">பழைய ஏற்பாடு</string>
+    <string name="old_testament_count">39 புத்தகங்கள் • 929 அதிகாரங்கள்</string>
+    <string name="new_testament_title">புதிய ஏற்பாடு</string>
+    <string name="new_testament_count">27 புத்தகங்கள் • 260 அதிகாரங்கள்</string>
+
+    <!-- Books -->
+    <string name="books_header">வேதாகமப் புத்தகங்கள்</string>
+    <string name="search_books_hint">புத்தகத்தின் பெயரைத் தேடுங்கள்...</string>
+    <string name="all_books">அனைத்தும் (66)</string>
+    <string name="chapters_label">%1$d அதிகாரங்கள்</string>
+    <string name="select_chapter">அதிகாரம் தேர்வு செய்க</string>
+
+    <!-- Reader -->
+    <string name="mode_tamil">தமிழ்</string>
+    <string name="mode_english">English</string>
+    <string name="mode_parallel">இருமொழி</string>
+    <string name="prev_chapter">முந்தைய</string>
+    <string name="next_chapter">அடுத்த</string>
+    <string name="listen_chapter">கேட்க</string>
+    <string name="stop_listening">நிறுத்து</string>
+    <string name="display_settings">வாசிப்பு அமைப்புகள்</string>
+    <string name="font_size">எழுத்து அளவு</string>
+    <string name="reading_theme">வாசிப்பு நிறம்</string>
+    <string name="theme_parchment">பகல்</string>
+    <string name="theme_sepia">பழைய ஏடு</string>
+    <string name="theme_night">இரவு</string>
+    <string name="verse_copied">வசனம் நகலெடுக்கப்பட்டது</string>
+    <string name="bookmark_added">புக்மார்க்கில் சேர்க்கப்பட்டது</string>
+    <string name="bookmark_removed">புக்மார்க்கிலிருந்து நீக்கப்பட்டது</string>
+    <string name="offline_ready">ஆஃப்லைனில் தயார்</string>
+    <string name="loading_chapter">அதிகாரம் ஏற்றப்படுகிறது...</string>
+    <string name="chapter_load_error">இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="retry">மீண்டும் முயற்சி</string>
+
+    <!-- Search -->
+    <string name="search_title">வசனத் தேடல்</string>
+    <string name="search_hint">தமிழ் அல்லது English வார்த்தை (எ.கா. அன்பு, love, மேய்ப்பர்)</string>
+    <string name="search_empty_prompt">தேவ வார்த்தையைத் தேட மேலே தட்டச்சு செய்யுங்கள்</string>
+    <string name="search_no_results">பொருத்தமான வசனங்கள் கிடைக்கவில்லை.</string>
+
+    <!-- Saved -->
+    <string name="saved_title">சேமித்த வசனங்கள்</string>
+    <string name="filter_all">அனைத்தும்</string>
+    <string name="filter_bookmarks">புக்மார்க்</string>
+    <string name="filter_highlights">வண்ணக் குறிப்பு</string>
+    <string name="saved_empty_title">சேமித்த வசனங்கள் இல்லை</string>
+    <string name="saved_empty_desc">வாசிக்கும்போது எந்த வசனத்தையும் தட்டி புக்மார்க் அல்லது வண்ணம் இடலாம்.</string>
+    <string name="remove_saved">நீக்கு</string>
+</resources>

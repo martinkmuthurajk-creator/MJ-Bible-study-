@@ -1,0 +1,6 @@
+{
+  "name": "MJ Bible Study",
+  "description": "MJ Bible Study App — Read, Study & Grow with Tamil OV & English KJV Bible, Split View, Search, Bookmarks & Audio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
